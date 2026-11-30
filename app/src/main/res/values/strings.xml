@@ -38,6 +38,8 @@
     <!-- Shown after Forget this spot, until the next press; pressing it puts the spot back -->
     <string name="forgotten_undo">Spot forgotten — tap to undo</string>
     <string name="no_maps">There is no maps app on this phone to open that with.</string>
+    <string name="copied_for_maps">Coordinates copied. In Maps, hold the search box and paste.</string>
+    <string name="copied_no_maps">No maps app here takes a location. The coordinates are copied.</string>
     <string name="no_share">Nothing on this phone can take a shared message.</string>
 
     <!-- The parking meter -->

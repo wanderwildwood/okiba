@@ -199,7 +199,7 @@ fun MainScreen(
                         val label = stringResource(R.string.spot_label)
                         val whenText = whenText(shown.timeMillis, is24)
                         OutlinedButtonMMD(
-                            onClick = { onSay(if (openInMaps(context, shown, label)) null else Say.NoMaps) },
+                            onClick = { onSay(openInMaps(context, shown, label)) },
                             modifier = Modifier.weight(3f).height(52.dp),
                         ) { TextMMD(text = stringResource(R.string.open_in_maps), style = MaterialTheme.typography.bodySmall, maxLines = 1) }
                         OutlinedButtonMMD(
@@ -213,6 +213,8 @@ fun MainScreen(
                         TextMMD(
                             text = stringResource(
                                 when (say) {
+                                    Say.CopiedForMaps -> R.string.copied_for_maps
+                                    Say.Copied -> R.string.copied_no_maps
                                     Say.NoMaps -> R.string.no_maps
                                     Say.NoShare -> R.string.no_share
                                 },
@@ -385,10 +387,27 @@ private fun whenText(millis: Long, is24: Boolean): String {
         .format(Instant.ofEpochMilli(millis).atZone(ZoneId.systemDefault()))
 }
 
-/** Hands the spot to a maps app; false when the phone has none, for the screen to say so. */
-private fun openInMaps(context: android.content.Context, spot: Spot, label: String): Boolean {
+/** The Kompakt's own Maps, which takes no location links: a place reaches it only through its search box. */
+private const val MUDITA_MAPS = "com.mudita.maps"
+
+/**
+ * Hands the spot to a maps app that takes a location link. When none does, the coordinates go to
+ * the clipboard, and the phone's own Maps is opened if it is there, for one paste into its search.
+ * Returns what the screen should say, or null when a maps app took the spot.
+ */
+private fun openInMaps(context: android.content.Context, spot: Spot, label: String): Say? {
     val intent = Intent(Intent.ACTION_VIEW, Uri.parse(spot.geoUri(label))).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-    return runCatching { context.startActivity(intent) }.isSuccess
+    if (runCatching { context.startActivity(intent) }.isSuccess) return null
+    val copied = runCatching {
+        val clipboard = context.getSystemService(android.content.ClipboardManager::class.java)
+        clipboard.setPrimaryClip(android.content.ClipData.newPlainText(label, spot.coordinates()))
+    }.isSuccess
+    if (!copied) return Say.NoMaps
+    val maps = context.packageManager.getLaunchIntentForPackage(MUDITA_MAPS) ?: return Say.Copied
+    // Said over Maps as it opens, since this screen is no longer the one in view.
+    android.widget.Toast.makeText(context, R.string.copied_for_maps, android.widget.Toast.LENGTH_LONG).show()
+    runCatching { context.startActivity(maps.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+    return Say.CopiedForMaps
 }
 
 private fun share(context: android.content.Context, spot: Spot, label: String, whenText: String): Boolean {

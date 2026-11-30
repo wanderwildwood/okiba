@@ -35,7 +35,7 @@ data class Far(
 enum class Job { Mark, Far }
 
 /** A line the screen says in place of a Toast, until the next press. */
-enum class Say { NoMaps, NoShare }
+enum class Say { CopiedForMaps, Copied, NoMaps, NoShare }
 
 data class UiState(
     val history: History = History(),

@@ -40,6 +40,8 @@
         <package android:name="com.wanderwildwood.iori" />
         <!-- DuraSpeed, the Kompakt's background manager: only to say whether it is there. -->
         <package android:name="com.mediatek.duraspeed" />
+        <!-- The Kompakt's own Maps: opened after the coordinates are copied, since it takes no location links. -->
+        <package android:name="com.mudita.maps" />
         <!-- The other apps that act on selected text, so the note field's selection menu can list them. -->
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT" />

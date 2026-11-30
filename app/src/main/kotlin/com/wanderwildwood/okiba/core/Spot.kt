@@ -29,7 +29,8 @@ data class Spot(
 
     private fun latString() = String.format(java.util.Locale.US, "%.6f", latitude)
     private fun lonString() = String.format(java.util.Locale.US, "%.6f", longitude)
-    private fun coordinates() = "${latString()},${lonString()}"
+    /** Latitude and longitude as a maps search box takes them when pasted. */
+    fun coordinates() = "${latString()},${lonString()}"
 
     private fun String.encodeLabel(): String =
         replace("%", "%25").replace("(", "%28").replace(")", "%29").replace(" ", "%20")
