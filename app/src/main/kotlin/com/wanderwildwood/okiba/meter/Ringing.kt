@@ -43,7 +43,9 @@ object Ringing {
     private const val RING = "meter_ring"
     /** The service's notification: the service makes the sound, so the channel has none. */
     const val RINGING = "meter_ringing"
-    private const val QUIET = "meter_quiet"
+    private const val QUIET = "meter_missed"
+    /** Its channel before it had the notification light; a channel keeps the light it was made with. */
+    private const val OLD_QUIET = "meter_quiet"
 
     /** Silent and out of the way, for the moment the service must show something before stopping. */
     private const val STARTING = "meter_starting"
@@ -102,7 +104,9 @@ object Ringing {
                 setBypassDnd(true)
             },
         )
-        nm.createNotificationChannel(
+        LightChannel.ensure(
+            nm,
+            OLD_QUIET,
             NotificationChannel(QUIET, context.getString(R.string.channel_quiet), NotificationManager.IMPORTANCE_DEFAULT).apply {
                 setSound(null, null)
                 enableVibration(false)
