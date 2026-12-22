@@ -75,6 +75,8 @@ fun MeterBlock(meter: Meter?, now: Long, warnMinutes: Int, onStart: (MeterChoice
                                 style = MaterialTheme.typography.bodyMedium,
                                 fontWeight = if (armedMinutes == m) FontWeight.Bold else FontWeight.Normal,
                                 maxLines = 1,
+                                softWrap = false,
+                                modifier = Modifier.narrowToFit(),
                             )
                         }
                     }
@@ -82,10 +84,10 @@ fun MeterBlock(meter: Meter?, now: Long, warnMinutes: Int, onStart: (MeterChoice
                 Spacer(Modifier.height(10.dp))
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     OutlinedButtonMMD(onClick = { lengthOpen = true }, modifier = Modifier.weight(1f).height(52.dp)) {
-                        TextMMD(text = stringResource(R.string.meter_other), style = MaterialTheme.typography.bodyMedium, maxLines = 1)
+                        TextMMD(text = stringResource(R.string.meter_other), style = MaterialTheme.typography.bodyMedium, maxLines = 1, softWrap = false, modifier = Modifier.narrowToFit())
                     }
                     OutlinedButtonMMD(onClick = { endsAtOpen = true }, modifier = Modifier.weight(1f).height(52.dp)) {
-                        TextMMD(text = stringResource(R.string.meter_ends_at_choice), style = MaterialTheme.typography.bodyMedium, maxLines = 1)
+                        TextMMD(text = stringResource(R.string.meter_ends_at_choice), style = MaterialTheme.typography.bodyMedium, maxLines = 1, softWrap = false, modifier = Modifier.narrowToFit())
                     }
                 }
                 // The question goes under both rows, not between them: there it pushed "Other length"
