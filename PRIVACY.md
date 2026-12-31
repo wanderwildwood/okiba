@@ -1,6 +1,6 @@
 # Privacy
 
-Last updated 29 December 2026.
+Last updated 31 December 2026.
 
 Parked collects nothing and sends nothing anywhere. It has no internet permission, so it
 cannot.
@@ -20,9 +20,9 @@ this spot** removes one sooner.
 **How far?** compares a fresh position with a saved one on the phone and shows the answer. The
 fresh position is not saved.
 
-**Open in maps** and **Share** hand the spot to another app only when you press them, and what
+**Maps** and **Share** hand the spot to another app only when you press them, and what
 that app does with it is that app's own business. Where no maps app on the phone takes a
-location, Open in maps copies the coordinates to the clipboard instead and opens the phone's own
+location, Maps copies the coordinates to the clipboard instead and opens the phone's own
 Maps, for you to paste them into its search. The shared text holds the spot's name and
 time, its note if it has one, the coordinates, a `geo:` link and an openstreetmap.org link;
 whoever opens that link shows the place to OpenStreetMap.

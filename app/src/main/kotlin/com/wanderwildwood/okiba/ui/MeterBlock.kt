@@ -52,12 +52,6 @@ fun MeterBlock(meter: Meter?, now: Long, warnMinutes: Int, onStart: (MeterChoice
     var endsAtOpen by remember { mutableStateOf(false) }
 
     Column(Modifier.fillMaxWidth().padding(top = 18.dp)) {
-        TextMMD(
-            text = stringResource(R.string.meter_heading),
-            style = MaterialTheme.typography.labelSmall,
-            fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(bottom = 6.dp),
-        )
         when {
             meter == null -> {
                 // A preset asks once, in its own face: a stray tap after a scroll only arms it, and
@@ -169,7 +163,7 @@ private fun ProblemRow(p: Problem, onOpen: () -> Unit) {
     Column(Modifier.fillMaxWidth().padding(top = 14.dp)) {
         TextMMD(text = stringResource(p.text), style = MaterialTheme.typography.bodyMedium)
         Spacer(Modifier.height(10.dp))
-        // Outlined: the one filled button on this screen is Mark this spot.
+        // Outlined: a filled button is kept for the one main press of a page.
         OutlinedButtonMMD(onClick = onOpen, modifier = Modifier.fillMaxWidth().height(48.dp)) {
             TextMMD(text = stringResource(p.button), style = MaterialTheme.typography.bodyMedium)
         }
@@ -261,7 +255,7 @@ private fun lengthText(minutes: Int): String {
 }
 
 @Composable
-private fun lengthLeft(minutes: Long): String {
+internal fun lengthLeft(minutes: Long): String {
     val h = (minutes / 60).toInt()
     val m = (minutes % 60).toInt()
     return when {

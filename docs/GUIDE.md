@@ -23,14 +23,14 @@ ships with.
   for one good to about 15 m, or 20 seconds after the first, and keeps the best; it always says
   how exact the spot is. A note, such as "level 3, row C", can be added afterwards.
 - **How far?** takes another position and says how far away the car is and which way, as a
-  distance and a compass point: "180 m NE". If you are within the margin of error it says
+  distance, large, with the direction under it: "180 m", "northeast". If you are within the margin of error it says
   "About here" rather than a number it cannot stand behind, and it always says how sure the
   phone is of where you are standing.
-- **Open in maps** hands the spot to whatever maps app is on the phone, as a standard `geo:`
+- **Maps** hands the spot to whatever maps app is on the phone, as a standard `geo:`
   address, so HERE WeGo, Organic Maps, OsmAnd or any other can take it from there.
 - **Share** sends the spot as plain text: a line to read, a `geo:` link and a web map link.
-- **Forget this spot** asks once more, in its own face, before it does.
-- **Meter**: 30 min, 1 h, 2 h, another length, or the time on the ticket ("Ends at…"). The app
+- **Forget this spot**, on the spot's **Details** page with the coordinates (press the line that says when it was marked), asks once more, in its own face, before it does.
+- **Meter**, a page of its own: 30 min, 1 h, 2 h, another length, or the time on the ticket ("Ends at…"). The app
   rings a few minutes before the meter ends (10 by default; Settings changes it or turns it off)
   and again when it ends, with the phone's alarm sound and a buzz, and lights the screen over the
   lock screen. A ring nobody answers stops after two minutes and leaves a "Missed meter alarm"
@@ -39,7 +39,7 @@ ships with.
   come more than two minutes late is left as a "Missed meter alarm" notification. On a Kompakt it says once to switch Parked on in DuraSpeed, which would otherwise
   shut it down and its alarm with it; Settings shows that step again. The meter is a reminder:
   check the parking rules and the real meter yourself.
-- The last five spots are kept, newest first; press an earlier one to bring it back to the top.
+- The last five spots are kept, newest first; press the line that says when, and then an earlier one to bring it back to the top.
 - Distances are in meters or feet as the phone's country uses them (from its SIM card, the mobile
   network it is on, or its language setting), and Settings can fix them to either.
 
