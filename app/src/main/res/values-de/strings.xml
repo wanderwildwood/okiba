@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Parked</string>
+
+    <!-- Top bar: icon description read aloud by a screen reader -->
+    <string name="cd_about">Über</string>
+    <string name="cd_settings">Einstellungen</string>
+    <string name="cd_back">Zurück</string>
+
+    <!-- The button that does the one thing the app is for -->
+    <string name="mark">Diesen Platz merken</string>
+    <!-- The same button (and How far?) while waiting for the GPS; pressing it gives up -->
+    <string name="finding_stop">Position wird gesucht… tippen zum Abbrechen</string>
+    <string name="empty">Noch nichts gemerkt. Drücke die Taste, wenn du das Auto verlässt.</string>
+
+    <!-- Why a press did not give a position -->
+    <string name="notice_no_fix">Noch keine Position. Ein Dach oder eine Garage verdeckt den Himmel; versuche es näher an einer Öffnung noch einmal.</string>
+    <string name="notice_off">Der Standort ist auf diesem Telefon ausgeschaltet. Schalte ihn in den Einstellungen ein und drücke dann erneut.</string>
+    <string name="notice_precise">Das braucht genauen Standort. Erlaube ihn für Parked in den Einstellungen unter Apps (die Zeile unten öffnet sie) und drücke dann erneut.</string>
+
+    <!-- The shown spot -->
+    <!-- The name a maps app puts on the pin -->
+    <string name="spot_label">Parked</string>
+    <!-- %1$s is a distance such as 8 m -->
+    <string name="good_to">Genau bis auf %1$s</string>
+    <string name="add_note">Notiz hinzufügen, etwa Ebene 3, Reihe C</string>
+    <string name="how_far">Wie weit?</string>
+    <!-- %1$s is a distance (180 m), %2$s a compass point (NE): how far away the car is and which way -->
+    <string name="far_result">%1$s %2$s</string>
+    <string name="far_here">Ungefähr hier</string>
+    <!-- %1$s is a distance: how sure the phone is of where you stand now -->
+    <string name="far_accuracy">Deine Position ist genau bis auf %1$s</string>
+    <string name="open_in_maps">In Karten öffnen</string>
+    <string name="share">Teilen</string>
+    <string name="forget">Diesen Platz vergessen</string>
+    <string name="forget_armed">Diesen Platz vergessen — erneut tippen</string>
+    <string name="earlier">Früher</string>
+    <!-- Shown after Forget this spot, until the next press; pressing it puts the spot back -->
+    <string name="forgotten_undo">Platz vergessen — tippen zum Rückgängigmachen</string>
+    <string name="no_maps">Auf diesem Telefon gibt es keine Karten-App, um das zu öffnen.</string>
+    <string name="copied_for_maps">Koordinaten kopiert. Halte in Karten das Suchfeld gedrückt und füge ein.</string>
+    <string name="copied_no_maps">Keine Karten-App hier nimmt einen Standort an. Die Koordinaten sind kopiert.</string>
+    <string name="no_share">Nichts auf diesem Telefon kann eine geteilte Nachricht annehmen.</string>
+
+    <!-- The parking meter -->
+    <string name="meter_heading">Parkuhr</string>
+    <string name="meter_other">Andere Dauer</string>
+    <string name="meter_ends_at_choice">Endet um…</string>
+    <string name="meter_other_title">Wie lange läuft die Parkuhr?</string>
+    <string name="meter_ends_at_title">Wann endet die Parkuhr?</string>
+    <string name="meter_start">Start</string>
+    <string name="meter_preset_armed">Parkuhr für %1$s starten — erneut tippen</string>
+    <!-- %1$s is a time of day, such as 14:30 -->
+    <string name="meter_ends">Parkuhr läuft ab um %1$s</string>
+    <string name="meter_ends_tomorrow">Parkuhr läuft ab um %1$s morgen</string>
+    <!-- Under a ticket time that has already passed today -->
+    <string name="meter_tomorrow">Morgen</string>
+    <string name="meter_ended">Parkuhr abgelaufen um %1$s</string>
+    <string name="meter_warn_at">Warnt um %1$s</string>
+    <!-- Under a running meter: Android lets an app ring after a restart only once the phone is unlocked -->
+    <string name="meter_restart_note">Wenn das Telefon neu startet, klingelt die Parkuhr erst, nachdem das Telefon wieder entsperrt ist, und ein Klingeln, das mehr als zwei Minuten zu spät ist, wird nur als verpasst angezeigt.</string>
+    <string name="meter_cancel">Parkuhr abbrechen</string>
+    <string name="meter_cancel_armed">Parkuhr abbrechen — erneut tippen</string>
+    <string name="meter_clear">Löschen</string>
+    <!-- Lengths on the buttons and in the length dialog -->
+    <string name="length_min">%1$d min</string>
+    <string name="length_h">%1$d h</string>
+    <string name="length_h_min">%1$d h %2$d min</string>
+    <!-- How long a running meter has left -->
+    <string name="left_min">noch %1$d min</string>
+    <string name="left_h">noch %1$d h</string>
+    <string name="left_h_min">noch %1$d h %2$d min</string>
+
+    <!-- The ring: notification and the screen over the lock screen -->
+    <string name="channel_ring">Parkuhr-Alarm</string>
+    <string name="channel_ring_about">Die Warnung vor dem Ende einer Parkuhr und ihr Ende.</string>
+    <string name="channel_ring_fallback">Parkuhr-Alarm, falls Parked ihn nicht abspielen kann</string>
+    <string name="channel_ring_fallback_about">Wird nur genutzt, wenn Android Parked den Parkuhr-Alarm nicht selbst abspielen lässt.</string>
+    <string name="channel_starting">Parkuhr-Alarm, wird vorbereitet</string>
+    <string name="channel_starting_about">Wird einen Moment lang angezeigt, wenn keine Parkuhr klingeln soll, und sofort wieder entfernt.</string>
+    <string name="channel_quiet">Parkuhr, leise</string>
+    <!-- %1$d is minutes -->
+    <string name="ring_warn_title">Parkuhr läuft in %1$d min ab</string>
+    <string name="ring_end_title">Parkuhr abgelaufen</string>
+    <!-- %1$s is a time of day -->
+    <string name="ring_warn_text">Die Parkuhr läuft ab um %1$s</string>
+    <string name="ring_end_text">Die Parkuhr ist abgelaufen um %1$s</string>
+    <!-- The notification left when nobody answered the ring, or it was due while the phone was off -->
+    <string name="ring_missed_end_title">Verpasster Parkuhr-Alarm</string>
+    <string name="ring_missed_warn_title">Verpasste Parkuhr-Warnung</string>
+    <string name="ring_stop">Stopp</string>
+    <string name="ring_dismiss">Ausblenden</string>
+    <string name="ring_sound_failed">Der Alarmton konnte nicht abgespielt werden. Es vibriert stattdessen.</string>
+    <string name="ring_open">Parked öffnen</string>
+
+    <!-- What would stop the meter ringing, each with its mend -->
+    <string name="setup_duraspeed">Ein Schritt, damit die Parkuhr klingelt: Die DuraSpeed-Einstellung des Telefons kann Parked beenden und den Alarm mit ihr. Öffne DuraSpeed, tippe auf Öffnen und schalte Parked ein.</string>
+    <string name="setup_duraspeed_open">DuraSpeed öffnen</string>
+    <string name="setup_duraspeed_done">Sie ist eingeschaltet</string>
+    <string name="setup_notifications">Benachrichtigungen sind für Parked aus, daher kann die Parkuhr nicht klingeln.</string>
+    <string name="setup_turn_on">Einschalten</string>
+    <string name="setup_exact">Parked darf keine exakten Alarme setzen, daher kann die Parkuhr Minuten zu spät klingeln.</string>
+    <string name="setup_allow">Erlauben</string>
+    <string name="setup_full_screen">Parked darf den Bildschirm nicht füllen, daher klingelt die Parkuhr nur mit einer Benachrichtigung.</string>
+    <string name="setup_cannot_open">Dieses Telefon hat keine Seite für diese Einstellung.</string>
+
+    <!-- How long ago -->
+    <string name="age_now">Gerade eben</string>
+    <string name="age_min">vor %1$d min</string>
+    <string name="age_h">vor %1$d h</string>
+    <string name="age_h_min">vor %1$d h %2$d min</string>
+    <string name="age_d">vor %1$d Tg.</string>
+    <string name="age_d_h">vor %1$d Tg. %2$d h</string>
+
+    <!-- The eight points of the compass, clockwise from north -->
+    <string-array name="compass">
+        <item>N</item>
+        <item>NO</item>
+        <item>O</item>
+        <item>SO</item>
+        <item>S</item>
+        <item>SW</item>
+        <item>W</item>
+        <item>NW</item>
+    </string-array>
+
+    <!-- The note dialog -->
+    <string name="note_title">Notiz</string>
+    <string name="note_hint">Ebene 3, Reihe C</string>
+    <string name="note_save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+
+    <!-- Asking for location: said here before Android asks -->
+    <string name="rationale_title">Wo bist du?</string>
+    <string name="rationale">Parked fragt das GPS des Telefons nach deiner Position, wenn du eine Taste drückst, bis zu 45 Sekunden lang, bis sie genau genug ist, und behält sie auf diesem Telefon. Es beobachtet nie im Hintergrund und kann nicht online gehen.</string>
+    <string name="rationale_go">Weiter</string>
+
+    <!-- About dialog. Keep the names of the app, people, projects and licences as they are -->
+    <!-- %1$s is the version number -->
+    <string name="about_title">Parked %1$s</string>
+    <string name="about_what">Merkt sich, wo du das Auto abgestellt hast, und klingelt, bevor die Parkuhr abläuft.</string>
+    <string name="about_privacy_title">Datenschutz</string>
+    <string name="about_privacy">Alles, was du in diese App eingibst, bleibt auf diesem Telefon. Sie hat keinen Internetzugriff, daher wird nichts irgendwohin gesendet und nichts über dich gesammelt.</string>
+    <string name="about_privacy_more">Der Standort wird vom GPS des Telefons nur gelesen, nachdem du „Diesen Platz merken“ oder „Wie weit?“ drückst, bis zu 45 Sekunden lang, und nie im Hintergrund.</string>
+    <string name="about_privacy_spots">Deine letzten fünf Plätze, mit ihren Notizen, werden auf diesem Telefon gespeichert und mit der App entfernt. „In Karten öffnen“ und „Teilen“ übergeben einen Platz nur dann an eine andere App, wenn du sie drückst. Der geteilte Text enthält Name und Zeit des Platzes, seine Notiz, falls es eine gibt, die Koordinaten, einen geo:-Link und einen openstreetmap.org-Link; wer diesen Link öffnet, zeigt den Ort OpenStreetMap.</string>
+    <string name="about_privacy_meter">Die Parkuhr nutzt die Alarme und Benachrichtigungen des Telefons zum Klingeln und startet nach einem Neustart nur neu, um den Alarm einer laufenden Parkuhr wieder zu setzen; sie liest keinen Standort. Es gibt keine Werbung, keine Analyse und kein Tracking.</string>
+    <string name="about_privacy_links">„Füttere die Lamas“ öffnet eine Spendenseite von Square, einem Zahlungsunternehmen, in deinem Browser, und der Quellcode-Link öffnet GitHub. Nichts aus dieser App geht mit einem von beiden mit; was du dort tust, unterliegt deren eigenen Bedingungen.</string>
+    <string name="about_terms_title">Bedingungen</string>
+    <string name="about_terms">Diese App ist freie Software unter der GNU General Public License, nur Version 3. Sie kommt ohne Gewährleistung: Nutze sie auf eigenes Risiko.</string>
+    <string name="about_terms_meter">Die Parkuhr ist eine Erinnerung. Sie kann versäumen zu klingeln: Telefon aus oder leer, Alarmlautstärke heruntergedreht oder App vom Telefon beendet. Prüfe die Parkregeln und die echte Parkuhr selbst; die App haftet nicht für Parkgebühren oder Bußgelder.</string>
+    <string name="about_licence">GNU General Public License v3</string>
+    <string name="about_icons">Symbole von Material Symbols, Apache 2.0</string>
+    <!-- The donation link label, beside a drawing of a llama. A fixed phrase: a verb and an object -->
+    <string name="about_feed_the_llamas">Füttere die Lamas</string>
+    <!-- Said in place of the link when no app on the phone can open a web address; %1$s is the address -->
+    <string name="about_close">Schließen</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_units">Entfernungen</string>
+    <!-- %1$s is Metres or Feet: what the phone's country uses -->
+    <string name="units_auto">Wie das Land dieses Telefons: %1$s</string>
+    <string name="units_metres">Meter</string>
+    <string name="units_feet">Fuß und Meilen</string>
+    <string name="settings_warn">Vor dem Ende der Parkuhr warnen</string>
+    <string name="warn_off">Keine Warnung</string>
+    <!-- %1$d is minutes -->
+    <string name="warn_before">%1$d min vorher</string>
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">%s braucht hier keinen Lizenztext.</string>
+    <string name="licences_licence">Parked ist freie Software: GPL-3.0-only, Copyright wander wildwood. Was es verwendet, behält seine eigenen Lizenzen, unten aufgeführt.</string>
+    <string name="licences_back">Zurück</string>
+    <string name="about_no_browser_address">Kein Browser installiert. Die Adresse ist %1$s.</string>
+    <string name="open_app_settings">App-Einstellungen öffnen</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License v3 (vollständiger Text)</string>
+    <string name="licences_full_apache">Apache License 2.0 (vollständiger Text)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (vollständiger Text)</string>
+    <!-- shared-about: contact row + privacy section (edit in /opt/projects/shared-about) -->
+    <string name="about_write_to">Schreibe an %1$s</string>
+    <string name="about_no_mail_app">Keine E-Mail-App installiert. Die Adresse ist %1$s.</string>
+    <!-- shared-about: what a screen reader says for an About drawer, the heading passed in -->
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_intro_head">Was sie tut</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App wird von wander wildwood gemacht, einem unabhängigen Entwickler: eine Person, kein Unternehmen. Daher ist wander wildwood der Verantwortliche für alles, was die App selbst verarbeitet, und das ist sehr wenig: Was du eingibst, bleibt auf diesem Telefon, solange du es nicht selbst irgendwohin sendest, und nichts erreicht den Entwickler.</string>
+    <string name="privacy_contact_title">So erreichst du uns</string>
+    <string name="privacy_contact">Schreibe an email@wanderthe.dev, zu deinen Daten oder allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du Auskunft über die zu dir gespeicherten Daten verlangen, ihre Berichtigung oder Löschung, die Einschränkung der Verarbeitung oder Widerspruch dagegen, eine Kopie mitnehmen, eine Einwilligung widerrufen und dich bei einer Datenschutzbehörde beschweren. Da die App nur auf deinem Telefon speichert, kannst du das meiste selbst tun: entferne einen Platz mit „Diesen Platz vergessen“, brich eine laufende Parkuhr ab, lösche die App-Daten in Androids Einstellungen oder deinstalliere die App.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App gibt dem Entwickler keine personenbezogenen Daten, daher braucht der Entwickler dafür keine Rechtsgrundlage nach der DSGVO. Was die App auf diesem Telefon tut, tut sie für dich und für deinen eigenen Gebrauch.</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon speichert, bleibt, bis du es löschst, die App-Daten in Androids Einstellungen löschst oder die App deinstallierst. Was außerhalb der App gespeichert, geteilt oder synchronisiert wird, bleibt dort, bis es dort entfernt wird.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon ist, folgt die App seinem Dunkelmodus-Schalter. Sie fragt Home nur, ob der Dunkelmodus an ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <!-- /shared-about -->
+    <string name="settings_duraspeed">DuraSpeed</string>
+    <string name="settings_duraspeed_value">Der Schritt, der die Parkuhr klingeln lässt</string>
+    <string name="settings_dark">Dunkelmodus</string>
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+    <string name="selection_more">Mehr</string>
+</resources>
